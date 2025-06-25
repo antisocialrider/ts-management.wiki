@@ -2,10 +2,6 @@ This documentation provides an overview of the `ts-management` FiveM resource, c
 
 -----
 
-# ts-management Wiki
-
-## Table of Contents
-
   * [Overview](https://www.google.com/search?q=%23overview)
   * [Features](https://www.google.com/search?q=%23features)
   * [Dependencies](https://www.google.com/search?q=%23dependencies)
