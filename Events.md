@@ -17,3 +17,17 @@ These events are triggered from the client-side NUI (User Interface) to send dat
 | `ts-management:demoteEmployee`      | Requests the server to demote a selected employee.                          | `selectedEmployeeForActions.id` (string)                 |
 | `ts-management:fireEmployee`        | Requests the server to fire a selected employee.                            | `selectedEmployeeForActions.id` (string)                 |
 | `ts-management:closeUI`             | Notifies the server that the UI is being closed, allowing for focus release.| None                                                     |
+
+### Net Events (Server to Client)
+
+These events are triggered from the server-side to send updates or notifications to the client-side NUI.
+
+| Event Name                      | Description                                                  | Data Sent (if any)                                         |
+| :------------------------------ | :----------------------------------------------------------- | :--------------------------------------------------------- |
+| `ts-management:toggleUI`        | Toggles the visibility of the NUI.                           | `jobName` (string)                                         |
+| `ts-management:receiveEmployeeList`| Sends the updated list of employees to the client.          | `employees` (table of employee data)             |
+| `ts-management:receiveSocietyFunds`| Sends the current society balance to the client.            | `balance` (number)                               |
+| `ts-management:receiveTransactionHistory`| Sends the transaction history to the client.              | `history` (table of transaction data)            |
+| `ts-management:receiveNearbyPlayers`| Sends a list of nearby players to the client.               | `players` (table of player data)                 |
+| `ts-management:receiveJobRanks` | Sends the available job ranks to the client.                 | `ranks` (table of rank data)                     |
+| `ts-management:sendNuiNotification`| Displays a notification message on the client's screen.     | `message` (string), `type` (string: 'success', 'error', 'info') |
